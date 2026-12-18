@@ -1,20 +1,35 @@
+
 pluginManagement {
     repositories {
         google()
+        maven {
+            url "https://maven.aliyun.com/repository/google"
+        }
+        maven {
+            url "https://maven.aliyun.com/repository/central"
+        }
         mavenCentral()
         gradlePluginPortal()
-        maven { url "https://maven.aliyun.com/repository/google" }
-        maven { url "https://maven.aliyun.com/repository/jcenter" }
+        maven {
+            url "https://maven.aliyun.com/repository/jcenter"
+        }
     }
 }
 
 buildscript {
     repositories {
         google()
+        maven {
+            url "https://maven.aliyun.com/repository/google"
+        }
+        maven {
+            url "https://maven.aliyun.com/repository/central"
+        }
         mavenCentral()
         gradlePluginPortal()
-        maven { url "https://maven.aliyun.com/repository/google" }
-        maven { url "https://maven.aliyun.com/repository/jcenter" }
+        maven {
+            url "https://maven.aliyun.com/repository/jcenter"
+        }
     }
 
     dependencies {
@@ -27,13 +42,22 @@ buildscript {
 
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+
     repositories {
         google()
+        maven {
+            url "https://maven.aliyun.com/repository/google"
+        }
+        maven {
+            url "https://maven.aliyun.com/repository/central"
+        }
         mavenCentral()
-        maven { url "https://maven.aliyun.com/repository/google" }
-        maven { url "https://maven.aliyun.com/repository/jcenter" }
+        maven {
+            url "https://maven.aliyun.com/repository/jcenter"
+        }
     }
 }
 
 rootProject.name = "TaxGuz Launcher"
+
 include(":app")
